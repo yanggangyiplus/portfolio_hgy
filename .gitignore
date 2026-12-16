@@ -1,0 +1,10 @@
+.env*
+node_modules/
+.next/
+.vercel/
+.DS_Store
+submission/
+presentation/*.mp4
+presentation/*.mov
+__pycache__/
+.claude/settings.local.json
