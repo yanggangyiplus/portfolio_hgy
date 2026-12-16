@@ -8,3 +8,4 @@ presentation/*.mp4
 presentation/*.mov
 __pycache__/
 .claude/settings.local.json
+한가영-자료/
