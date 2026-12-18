@@ -1,0 +1,102 @@
+import Link from "next/link";
+import { me, cases, archive } from "@/content/site";
+
+const band = `${me.role} ■ VISION ■ DATA ■ DEPLOY ■ `;
+
+function Frame({ label = "IMAGE" }: { label?: string }) {
+  return <div className="frame" aria-hidden><span className="small">{label}</span></div>;
+}
+
+export default function Home() {
+  return (
+    <>
+      <header className="top small">
+        <nav><a href="#work">Work</a><a href="#archive">Archive</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+        <span className="display logo">HGY</span>
+        <div className="right"><a href={me.github}>GitHub</a><a href={`mailto:${me.email}`}>Mail</a></div>
+      </header>
+
+      <section className="hero">
+        <div className="display wordmark">{me.name}</div>
+        <Frame />
+        <div className="about">
+          <p className="small">About me</p>
+          <h1 className="one">{me.oneLiner}</h1>
+          <ul className="strengths">
+            {me.strengths.map((s, i) => (
+              <li key={s.title}><span className="small gray">0{i + 1}</span><b>{s.title}</b><span className="gray">{s.proof}</span></li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <div className="band section" aria-label={me.role}>
+        <div className="track display" aria-hidden><span>{band.repeat(3)}</span><span>{band.repeat(3)}</span></div>
+      </div>
+
+      <section id="work" className="wrap section">
+        <h2 className="display h2">Work</h2>
+        <div className="work">
+          {cases.map((c, i) => (
+            <Link key={c.slug} href={`/cases/${c.slug}`} className={`card c${i + 1}`}>
+              <Frame />
+              <span className="small no">{c.no}</span>
+              <div className="cap"><b>{c.title}</b><span className="gray">{c.sub}</span></div>
+            </Link>
+          ))}
+          <div className="card c3 soon">
+            <Frame label="COMING SOON" />
+            <span className="small no">03</span>
+            <div className="cap"><b>Final Project</b><span>최종 프로젝트 — 4차에 채웁니다</span></div>
+          </div>
+          <ol className="list">
+            {cases.map((c) => (
+              <li key={c.slug}><sup>{c.no}</sup><Link href={`/cases/${c.slug}`}>{c.title}</Link></li>
+            ))}
+            <li className="soon"><sup>03</sup>Final Project</li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="archive" className="wrap section">
+        <h2 className="display h2">Archive</h2>
+        {archive.map((g) => (
+          <div key={g.group} className="group">
+            <div><p className="display" style={{ fontSize: 16, lineHeight: 1.3 }}>{g.group}</p><p className="small gray" style={{ marginTop: 8 }}>{g.period}</p></div>
+            <ul className="rows">
+              {g.items.map((it) => {
+                const href = it.caseSlug ? `/cases/${it.caseSlug}` : it.link;
+                return (
+                  <li key={it.name}>
+                    <span className="name">{href ? <a href={href}>{it.name}</a> : it.name}</span>
+                    <span className="small gray">{it.period} · {it.team}</span>
+                    <span>{it.desc}</span>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        ))}
+      </section>
+
+      <section id="about" className="wrap section">
+        <h2 className="display h2">About</h2>
+        <div className="cols">
+          <p className="small gray">Who</p>
+          <p>패션디자인을 전공하고 카페 두 곳을 직접 운영했습니다. 2025년부터 AI 부트캠프 · 로보틱스 과정 · AI 네이티브 커리어 캠프에서 비전 모델과 AI 서비스를 만들고 있습니다.</p>
+        </div>
+        <div className="cols" style={{ marginTop: 48 }}>
+          <p className="small gray">Tools</p>
+          <p>Python · PyTorch · OpenCV · YOLO · SAM 3 · ROS 2 · FastAPI · PostgreSQL · Docker · Next.js<br />
+            <span className="gray">AI 활용 — Claude Code 로 개발하고, AI 에게 맡긴 일과 내가 고친 점을 위임 로그로 남깁니다.</span></p>
+        </div>
+      </section>
+
+      <footer id="contact" className="foot">
+        <div className="links small"><a href={`mailto:${me.email}`}>{me.email}</a><a href={me.github}>GitHub</a></div>
+        <div className="display wordmark">HGY</div>
+        <p className="small gray right">© 2026 Han Ga Yeong</p>
+      </footer>
+    </>
+  );
+}

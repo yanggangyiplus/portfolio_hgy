@@ -1,0 +1,23 @@
+{
+  "name": "portfolio-site",
+  "private": true,
+  "scripts": {
+    "sync": "node scripts/sync-cases.mjs",
+    "predev": "node scripts/sync-cases.mjs",
+    "prebuild": "node scripts/sync-cases.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "marked": "^18.4.2",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
+  }
+}
