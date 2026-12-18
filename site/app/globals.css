@@ -153,3 +153,5 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
   .theme-spacelog .pair { grid-template-columns: 1fr; }
   .theme-spacelog .case h2 { margin-top: 80px; }
 }
+.theme-spacelog .case video { display: block; width: 100%; border-radius: 16px; border: 1px solid var(--sl-line); margin: 32px 0 8px; background: #000; }
+.theme-spacelog .case video + p > em:only-child, .theme-spacelog .case p > em:only-child { display: block; font-size: 13px; color: var(--gray); font-style: normal; }

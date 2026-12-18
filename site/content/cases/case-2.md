@@ -64,6 +64,10 @@ Claude Code로 만들었습니다. 먼저 계획을 세우게 하고 제가 확�
 
 *완성된 웹 화면. 뽑아 둔 글자 덕분에 내용으로 찾고, AI에게 물어볼 수 있습니다*
 
+<video src="/cases/spacelog/demo.mp4" poster="/cases/spacelog/demo-poster.jpg" controls playsinline preload="none"></video>
+
+*시연 영상 1분 21초. 저장부터 찾기, AI 연결까지 보여 줍니다*
+
 ## 5. 배운 점
 내 컴퓨터에서 되는 것과 배포 환경에서 되는 것은 다릅니다. 차단이나 사용 한도, 서버가 잠드는 문제처럼 배포 환경의 제약을 먼저 확인해야 합니다.
 
@@ -73,4 +77,4 @@ Claude Code로 만들었습니다. 먼저 계획을 세우게 하고 제가 확�
 - GitHub: https://github.com/elvinleeys/space-log 팀 저장소
 - 배포 주소: https://web-ten-delta-98.vercel.app
 - 수집앱: https://github.com/elvinleeys/space-log/releases/latest
-- 시연 영상: https://drive.google.com/file/d/1YlaSq6710Vl_v5KxJM3upTee_wCiS2FP/view
+- 시연 영상: [/cases/spacelog/demo.mp4](/cases/spacelog/demo.mp4)
