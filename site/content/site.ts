@@ -56,3 +56,36 @@ export const archive: { group: string; period: string; items: Item[] }[] = [
     ],
   },
 ];
+
+// About 페이지. 근거: 한가영-자료 이력서. 공개 연락처는 이메일과 GitHub만, 전화 · 생년월일 · 주소는 넣지 않는다.
+export type Line = { period: string; title: string; org?: string; note?: string };
+export const profile = {
+  nameKo: "한가영",
+  intro: [
+    "패션디자인을 전공하고 카페와 스터디카페를 직접 창업해 운영했습니다. 매장에서는 판매 데이터를 보고 인력 배치와 재고를 정했습니다.",
+    "2025년부터 AI 부트캠프와 로보틱스 과정에서 비전 모델 학습부터 서비스 배포까지 직접 해 왔습니다. 지금은 원티드 AI 네이티브 커리어 캠프에 참여하고 있습니다.",
+  ],
+  career: [
+    { period: "2026.10 ~ 2027.01 예정", title: "AI 네이티브 커리어 캠프 2기", org: "원티드랩", note: "수강 중. Always with, SpaceLog 프로젝트" },
+    { period: "2026.04 ~ 2026.06", title: "K-Digital Training 로보틱스 심화캠프 6기", org: "패스트캠퍼스", note: "수료생 추천서. 카메라 캘리브레이션부터 3D 좌표 변환까지 구현" },
+    { period: "2025.08 ~ 2026.02", title: "K-Digital Training AI 부트캠프 18기", org: "패스트캠퍼스", note: "우수 수료생. AI 서비스 기획부터 개발, 배포까지" },
+    { period: "2022.11 ~ 2023.07", title: "카페 더홀트 대표", note: "판매 데이터로 인력 배치와 재고를 관리하고 브랜딩을 맡음" },
+    { period: "2021.10 ~ 2022.10", title: "스터디카페 더파고 백양점 대표", note: "창업과 초기 운영 매뉴얼, 시장 조사로 가격 정책을 세움" },
+  ] as Line[],
+  education: [
+    { period: "2020.03 ~ 2025.02", title: "RASARA FASHION DESIGN INSTITUTE", note: "패션디자인학과, 학점 3.73 / 4.5" },
+    { period: "2016.10 ~ 2019.06", title: "International Schools of North America", note: "Distinguished Honor" },
+  ] as Line[],
+  languages: [
+    { period: "2026.01", title: "OPIc IH", note: "영어로 실무 소통 가능" },
+    { period: "", title: "프랑스어 중상", note: "프랑스 국제학교 3년, 기본 회화와 독해" },
+  ] as Line[],
+  skills: [
+    { title: "언어", note: "Python, SQL, TypeScript" },
+    { title: "모델과 비전", note: "PyTorch, scikit-learn, OpenCV, YOLO, SAM 3" },
+    { title: "로보틱스", note: "ROS 2, RealSense, Isaac Sim" },
+    { title: "LLM", note: "OpenAI, Claude, Gemini, Ollama, ChromaDB" },
+    { title: "서버와 배포", note: "FastAPI, PostgreSQL, SQLite, Docker, Cloud Run, Firebase, Vercel, Render, Supabase" },
+    { title: "AI 개발 도구", note: "Claude Code로 개발하고 위임 로그를 남깁니다" },
+  ],
+};
