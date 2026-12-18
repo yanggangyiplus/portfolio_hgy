@@ -36,8 +36,7 @@ export default function About() {
         <div className="cols about-block">
           <p className="small gray">Profile</p>
           <div className="profile">
-            {/* 이력서 증명사진. 원본 해상도가 320x412 라 더 크게 늘리지 않는다 */}
-            <img src="/me.jpg" alt="한가영 프로필 사진" width={240} height={309} className="photo" />
+            <img src="/me.jpg" alt="한가영 프로필 사진" width={780} height={1004} className="photo" />
             <div>
             <p className="about-name">{profile.nameKo} <span className="display">{me.name}</span></p>
             <p className="gray">{me.role}, 신입</p>

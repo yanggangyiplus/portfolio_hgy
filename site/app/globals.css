@@ -116,9 +116,9 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
 @media (max-width: 760px) {
   .timeline li { grid-template-columns: 1fr; gap: 4px; }
 }
-.profile { display: grid; grid-template-columns: 240px 1fr; gap: 40px; align-items: start; }
+.profile { display: grid; grid-template-columns: 300px 1fr; gap: 40px; align-items: start; }
 .photo { display: block; width: 100%; height: auto; }
 @media (max-width: 760px) {
   .profile { grid-template-columns: 1fr; gap: 24px; }
-  .photo { width: 160px; }
+  .photo { width: 200px; }
 }
