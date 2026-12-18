@@ -15,7 +15,7 @@ export const me = {
 
 // 케이스 카드. theme 이 있으면 케이스 페이지가 그 프로젝트 발표 자료의 테마를 따른다
 export const cases: { slug: string; file: string; no: string; title: string; sub: string; tag: string; theme?: string; tagline?: string }[] = [
-  { slug: "always-with", file: "case-1.md", no: "01", title: "Always with", sub: "낙상을 알리고 안부를 나누는 가족 돌봄 웹앱", tag: "AI NATIVE CAREER CAMP 1차" },
+  { slug: "always-with", file: "case-1.md", no: "01", title: "Always with", sub: "낙상을 알리고 안부를 나누는 가족 돌봄 웹앱", tag: "AI NATIVE CAREER CAMP 1차", theme: "always", tagline: "언제 어디서나 서로 돌보는 가족" },
   { slug: "spacelog", file: "case-2.md", no: "02", title: "SpaceLog", sub: "흩어진 기록을 내용으로 다시 찾는 서비스", tag: "AI NATIVE CAREER CAMP 2차", theme: "spacelog", tagline: "기억나는 대로 꺼내 쓰는, 나만의 기록 우주" },
 ];
 

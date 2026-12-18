@@ -22,7 +22,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
   const c = cases.find((x) => x.slug === slug);
   if (!c) notFound();
   return (
-    <div className={c.theme ? `theme-${c.theme}` : undefined}>
+    <div className={c.theme ? `themed theme-${c.theme}` : undefined}>
       <header className="top small">
         <nav><Link href="/#work">Work</Link></nav>
         <Link href="/" className="display logo" style={{ textDecoration: "none" }}>HGY</Link>
@@ -34,6 +34,13 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
           <img src="/cases/spacelog/logo.svg" alt="spacelog" className="sl-logo" />
           <p>{c.tagline}</p>
           <img src="/cases/spacelog/astronaut.webp" alt="" className="sl-astro" />
+        </section>
+      )}
+      {c.theme === "always" && (
+        <section className="aw-hero">
+          <span className="aw-disc" aria-hidden />
+          <p className="aw-title" role="img" aria-label="Always with">Always with<span /></p>
+          <p>{c.tagline}</p>
         </section>
       )}
       <article className="case">
