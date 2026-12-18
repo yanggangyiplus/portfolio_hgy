@@ -36,7 +36,7 @@ export default function About() {
         <div className="cols about-block">
           <p className="small gray">Profile</p>
           <div className="profile">
-            <img src="/me.jpg" alt="한가영 프로필 사진" width={780} height={1004} className="photo" />
+            <img src="/me.jpg" alt="한가영 프로필 사진" width={780} height={760} className="photo" />
             <div>
             <p className="about-name">{profile.nameKo} <span className="display">{me.name}</span></p>
             <p className="gray">{me.role}, 신입</p>
