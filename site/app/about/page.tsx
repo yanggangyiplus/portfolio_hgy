@@ -35,10 +35,14 @@ export default function About() {
         <h1 className="display h2" style={{ marginTop: 64 }}>About</h1>
         <div className="cols about-block">
           <p className="small gray">Profile</p>
-          <div>
+          <div className="profile">
+            {/* 이력서 증명사진. 원본 해상도가 320x412 라 더 크게 늘리지 않는다 */}
+            <img src="/me.jpg" alt="한가영 프로필 사진" width={240} height={309} className="photo" />
+            <div>
             <p className="about-name">{profile.nameKo} <span className="display">{me.name}</span></p>
             <p className="gray">{me.role}, 신입</p>
             {profile.intro.map((t) => <p key={t} style={{ marginTop: 16 }}>{t}</p>)}
+          </div>
           </div>
         </div>
         <Block label="Career" lines={profile.career} />
