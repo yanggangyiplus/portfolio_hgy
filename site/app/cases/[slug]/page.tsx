@@ -24,7 +24,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
   return (
     <>
       <header className="top small">
-        <nav><Link href="/#work">← Work</Link></nav>
+        <nav><Link href="/#work">Work</Link></nav>
         <Link href="/" className="display logo" style={{ textDecoration: "none" }}>HGY</Link>
         <div className="right"><span className="gray">{c.tag}</span></div>
       </header>
@@ -32,7 +32,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
         <div className="frame" style={{ marginTop: 32 }}><span className="small">IMAGE</span></div>
         <div dangerouslySetInnerHTML={{ __html: load(c.file) }} />
       </article>
-      <footer className="foot"><Link className="small" href="/#work">← 다른 프로젝트</Link><span /><span /></footer>
+      <footer className="foot"><Link className="small" href="/#work">다른 프로젝트 보기</Link><span /><span /></footer>
     </>
   );
 }

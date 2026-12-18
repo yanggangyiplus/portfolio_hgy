@@ -17,7 +17,10 @@ export default function Home() {
       </header>
 
       <section className="hero">
-        <div className="display wordmark">{me.name}</div>
+        {/* SVG 글자는 화면 폭에 맞춰 늘고 줄어서 이름이 잘리지 않는다 */}
+        <svg className="display wordmark" viewBox="0 0 1000 118" role="img" aria-label={me.name}>
+          <text x="0" y="104" textLength="1000" lengthAdjust="spacingAndGlyphs" fontSize="128">{me.name}</text>
+        </svg>
         <Frame />
         <div className="about">
           <p className="small">About me</p>
@@ -47,7 +50,7 @@ export default function Home() {
           <div className="card c3 soon">
             <Frame label="COMING SOON" />
             <span className="small no">03</span>
-            <div className="cap"><b>Final Project</b><span>최종 프로젝트 — 4차에 채웁니다</span></div>
+            <div className="cap"><b>Final Project</b><span>최종 프로젝트는 4차에 채웁니다</span></div>
           </div>
           <ol className="list">
             {cases.map((c) => (
@@ -69,7 +72,7 @@ export default function Home() {
                 return (
                   <li key={it.name}>
                     <span className="name">{href ? <a href={href}>{it.name}</a> : it.name}</span>
-                    <span className="small gray">{it.period} · {it.team}</span>
+                    <span className="small gray">{it.period}<br />{it.team}</span>
                     <span>{it.desc}</span>
                   </li>
                 );
@@ -83,19 +86,19 @@ export default function Home() {
         <h2 className="display h2">About</h2>
         <div className="cols">
           <p className="small gray">Who</p>
-          <p>패션디자인을 전공하고 카페 두 곳을 직접 운영했습니다. 2025년부터 AI 부트캠프 · 로보틱스 과정 · AI 네이티브 커리어 캠프에서 비전 모델과 AI 서비스를 만들고 있습니다.</p>
+          <p>패션디자인을 전공하고 카페 두 곳을 직접 운영했습니다. 2025년부터 AI 부트캠프와 로보틱스 과정, AI 네이티브 커리어 캠프에서 비전 모델과 AI 서비스를 만들고 있습니다.</p>
         </div>
         <div className="cols" style={{ marginTop: 48 }}>
           <p className="small gray">Tools</p>
-          <p>Python · PyTorch · OpenCV · YOLO · SAM 3 · ROS 2 · FastAPI · PostgreSQL · Docker · Next.js<br />
-            <span className="gray">AI 활용 — Claude Code 로 개발하고, AI 에게 맡긴 일과 내가 고친 점을 위임 로그로 남깁니다.</span></p>
+          <p>Python, PyTorch, OpenCV, YOLO, SAM 3, ROS 2, FastAPI, PostgreSQL, Docker, Next.js<br />
+            <span className="gray">Claude Code로 개발하고, AI에게 맡긴 일과 직접 고친 점을 위임 로그로 남깁니다.</span></p>
         </div>
       </section>
 
       <footer id="contact" className="foot">
         <div className="links small"><a href={`mailto:${me.email}`}>{me.email}</a><a href={me.github}>GitHub</a></div>
         <div className="display wordmark">HGY</div>
-        <p className="small gray right">© 2026 Han Ga Yeong</p>
+        <p className="small gray right">2026 Han Ga Yeong</p>
       </footer>
     </>
   );
