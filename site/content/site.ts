@@ -13,10 +13,10 @@ export const me = {
   github: "https://github.com/yanggangyiplus",
 };
 
-// 케이스 카드 (사이트 프로젝트 카드 3칸)
-export const cases = [
+// 케이스 카드. theme 이 있으면 케이스 페이지가 그 프로젝트 발표 자료의 테마를 따른다
+export const cases: { slug: string; file: string; no: string; title: string; sub: string; tag: string; theme?: string; tagline?: string }[] = [
   { slug: "always-with", file: "case-1.md", no: "01", title: "Always with", sub: "낙상을 알리고 안부를 나누는 가족 돌봄 웹앱", tag: "AI NATIVE CAREER CAMP 1차" },
-  { slug: "spacelog", file: "case-2.md", no: "02", title: "SpaceLog", sub: "흩어진 기록을 내용으로 다시 찾는 서비스", tag: "AI NATIVE CAREER CAMP 2차" },
+  { slug: "spacelog", file: "case-2.md", no: "02", title: "SpaceLog", sub: "흩어진 기록을 내용으로 다시 찾는 서비스", tag: "AI NATIVE CAREER CAMP 2차", theme: "spacelog", tagline: "기억나는 대로 꺼내 쓰는, 나만의 기록 우주" },
 ];
 
 // 전체 프로젝트 아카이브. 근거: 한가영-자료 포트폴리오 프로젝트 리스트 · 이력서

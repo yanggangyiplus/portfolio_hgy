@@ -122,3 +122,34 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
   .profile { grid-template-columns: 1fr; gap: 24px; }
   .photo { width: 200px; }
 }
+
+/* SpaceLog 케이스 테마: 팀 발표 자료의 우주 테마를 따른다 (검정 + 별 + 파란 점 #0066CC + 둥근 카드 + 세리프 숫자) */
+.theme-spacelog { --sl-blue: #0066cc; --sl-card: #0e0e0e; --sl-line: #ffffff1f; background: #000 url(/cases/spacelog/stars.svg) center top / 1400px auto repeat; min-height: 100vh; }
+.sl-hero { position: relative; text-align: center; padding: 120px var(--side) 80px; overflow: hidden; }
+.sl-logo { width: min(460px, 70vw); height: auto; }
+.sl-hero p { margin-top: 20px; color: #cfcfcf; }
+.sl-planet { position: absolute; right: -60px; top: -40px; width: min(420px, 45vw); opacity: 0.95; }
+.sl-astro { position: absolute; left: 6%; bottom: 10px; width: min(150px, 22vw); }
+.theme-spacelog .case { max-width: 960px; }
+.theme-spacelog .case h1 { font-size: clamp(32px, 5vw, 56px); font-weight: 800; margin-top: 24px; }
+.theme-spacelog .case h1::after, .theme-spacelog .case h2::after { content: ""; display: inline-block; width: 0.22em; height: 0.22em; border-radius: 50%; background: var(--sl-blue); margin-left: 0.12em; }
+.theme-spacelog .case h2 { font-size: clamp(24px, 3.4vw, 36px); color: var(--fg); text-transform: none; letter-spacing: 0; border-top: 0; padding-top: 0; margin: 120px 0 24px; font-weight: 800; }
+.theme-spacelog .case img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--sl-line); margin: 32px 0 8px; }
+.theme-spacelog .case img + em, .theme-spacelog .case p > em:only-child { display: block; font-size: 13px; color: var(--gray); font-style: normal; }
+.theme-spacelog .case table { background: var(--sl-card); border: 1px solid var(--sl-line); border-radius: 16px; border-collapse: separate; overflow: hidden; }
+.theme-spacelog .case th { color: var(--sl-blue); }
+.theme-spacelog .case strong { color: var(--fg); }
+.theme-spacelog .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.theme-spacelog .pair img { margin: 0; }
+.theme-spacelog .stat { display: flex; align-items: baseline; gap: 16px; margin: 40px 0; padding: 32px; background: var(--sl-card); border: 1px solid var(--sl-line); border-radius: 16px; flex-wrap: wrap; }
+.theme-spacelog .stat b { font-family: var(--font-serif), serif; font-weight: 400; font-size: clamp(64px, 10vw, 120px); line-height: 1; }
+.theme-spacelog .stat b.blue { color: var(--sl-blue); }
+.theme-spacelog .stat span { font-size: 28px; color: var(--gray); }
+.theme-spacelog .stat p { flex-basis: 100%; margin: 8px 0 0; color: #cfcfcf; }
+.theme-spacelog .foot { border-top-color: var(--sl-line); }
+@media (max-width: 760px) {
+  .sl-hero { padding: 72px var(--side) 96px; }
+  .sl-astro { left: auto; right: 8%; bottom: 8px; width: 64px; }
+  .theme-spacelog .pair { grid-template-columns: 1fr; }
+  .theme-spacelog .case h2 { margin-top: 80px; }
+}

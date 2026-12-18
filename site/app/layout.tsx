@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
-import { Unbounded } from "next/font/google";
+import { Unbounded, DM_Serif_Display } from "next/font/google";
 import "./globals.css";
 
 const display = Unbounded({ subsets: ["latin"], weight: ["700"], variable: "--font-display" });
+// SpaceLog 케이스의 큰 숫자용 (발표 자료의 세리프 숫자)
+const serif = DM_Serif_Display({ subsets: ["latin"], weight: ["400"], variable: "--font-serif" });
 
 export const metadata: Metadata = {
   title: "HAN GA YEONG | AI/ML Engineer",
@@ -11,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="ko" className={display.variable}>
+    <html lang="ko" className={`${display.variable} ${serif.variable}`}>
       <head>
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
       </head>
