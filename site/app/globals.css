@@ -32,7 +32,7 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
 .frame { border: 1px solid var(--gray); aspect-ratio: 4 / 3; display: flex; align-items: center; justify-content: center; color: var(--gray); background: var(--bg); }
 .frame > span { font-size: var(--small); }
 .about { margin-top: 48px; }
-.about .one { font-size: var(--title); font-weight: 600; line-height: 1.35; max-width: 20em; margin: 16px auto 0; }
+.about .one { font-size: var(--title); font-weight: 600; line-height: 1.35; max-width: 20em; white-space: pre-line; margin: 16px auto 0; }
 .strengths { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; max-width: 1040px; margin: 64px auto 0; text-align: left; }
 .strengths b { display: block; font-weight: 600; }
 
