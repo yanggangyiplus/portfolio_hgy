@@ -201,10 +201,15 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
   }
 }
 
-/* 메인 사진 슬라이드: 6초에 세 장, 한 장씩 2초. 움직임을 줄인 설정이면 첫 장만 보인다 */
+/* 메인 사진 슬라이드: 9초에 세 장, 한 장씩 3초. 아래 점이 지금 몇 번째인지 같이 보여 준다. 움직임을 줄인 설정이면 첫 장만 보인다 */
 .slides img { position: absolute; inset: 0; opacity: 0; }
 .slides img:first-child { opacity: 1; }
+.dots { display: flex; justify-content: center; gap: 10px; margin-top: 16px; }
+.dots span { width: 6px; height: 6px; border-radius: 50%; background: var(--gray); }
+.dots span:first-child { background: var(--fg); }
 @media (prefers-reduced-motion: no-preference) {
-  .slides img { animation: slide 6s infinite; animation-delay: calc(var(--n) * 2s - 6s); }
+  .slides img, .dots span { animation: slide 9s infinite; animation-delay: calc(var(--n) * 3s - 9s); }
+  .dots span { animation-name: dot; }
 }
-@keyframes slide { 0%, 33% { opacity: 1; } 41%, 92% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes slide { 0%, 33% { opacity: 1; } 39%, 94% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes dot { 0%, 33% { background: var(--fg); } 39%, 94% { background: var(--gray); } 100% { background: var(--fg); } }
