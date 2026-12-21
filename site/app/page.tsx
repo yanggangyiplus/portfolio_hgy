@@ -3,7 +3,8 @@ import { me, cases, archive } from "@/content/site";
 
 const band = `${me.role} ■ VISION ■ DATA ■ DEPLOY ■ `;
 
-function Frame({ label = "IMAGE" }: { label?: string }) {
+function Frame({ label = "IMAGE", src }: { label?: string; src?: string }) {
+  if (src) return <div className="frame thumb" aria-hidden><img src={src} alt="" /></div>;
   return <div className="frame" aria-hidden><span className="small">{label}</span></div>;
 }
 
@@ -42,7 +43,7 @@ export default function Home() {
         <div className="work">
           {cases.filter((c) => !c.extra).map((c, i) => (
             <Link key={c.slug} href={`/cases/${c.slug}`} className={`card c${i + 1}`}>
-              <Frame />
+              <Frame src={c.thumb} />
               <span className="small no">{c.no}</span>
               <div className="cap"><b>{c.title}</b><span className="gray">{c.sub}</span></div>
             </Link>
