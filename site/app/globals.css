@@ -200,3 +200,11 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
     @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
   }
 }
+
+/* 메인 사진 슬라이드: 6초에 세 장, 한 장씩 2초. 움직임을 줄인 설정이면 첫 장만 보인다 */
+.slides img { position: absolute; inset: 0; opacity: 0; }
+.slides img:first-child { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .slides img { animation: slide 6s infinite; animation-delay: calc(var(--n) * 2s - 6s); }
+}
+@keyframes slide { 0%, 33% { opacity: 1; } 41%, 92% { opacity: 0; } 100% { opacity: 1; } }

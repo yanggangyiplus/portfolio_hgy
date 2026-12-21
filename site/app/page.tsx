@@ -22,7 +22,10 @@ export default function Home() {
         <svg className="display wordmark" viewBox="0 0 1000 118" role="img" aria-label={me.name}>
           <text x="0" y="104" textLength="1000" lengthAdjust="spacingAndGlyphs" fontSize="128">{me.name}</text>
         </svg>
-        <Frame src="/hero.jpg" />
+        {/* 세 장을 겹쳐 두고 2초마다 차례로 보여 준다 (globals.css .slides) */}
+        <div className="frame thumb slides" aria-hidden>
+          {[1, 2, 3].map((n) => <img key={n} src={`/hero-${n}.jpg`} alt="" style={{ "--n": n - 1 } as React.CSSProperties} />)}
+        </div>
         <div className="about">
           {/* 단어마다 순서 --i 를 주고, 스크롤에 맞춰 회색에서 흰색으로 차오르게 한다 (globals.css .one span) */}
           <h1 className="one">{me.oneLiner.split(/(\s+)/).map((w, i) => (/\s/.test(w) ? w : <span key={i} style={{ "--i": i / 2 } as React.CSSProperties}>{w}</span>))}</h1>
