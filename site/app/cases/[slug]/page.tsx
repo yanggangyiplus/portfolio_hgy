@@ -23,6 +23,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
   if (!c) notFound();
   return (
     <div className={c.theme ? `themed theme-${c.theme}` : undefined}>
+      <div className="progress" aria-hidden />
       <header className="top small">
         <nav><Link href="/#work">Work</Link></nav>
         <Link href="/" className="display logo" style={{ textDecoration: "none" }}>HGY</Link>

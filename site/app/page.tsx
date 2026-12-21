@@ -25,7 +25,8 @@ export default function Home() {
         <Frame />
         <div className="about">
           <p className="small">About me</p>
-          <h1 className="one">{me.oneLiner}</h1>
+          {/* 단어마다 순서 --i 를 주고, 스크롤에 맞춰 회색에서 흰색으로 차오르게 한다 (globals.css .one span) */}
+          <h1 className="one">{me.oneLiner.split(/(\s+)/).map((w, i) => (/\s/.test(w) ? w : <span key={i} style={{ "--i": i / 2 } as React.CSSProperties}>{w}</span>))}</h1>
           <ul className="strengths">
             {me.strengths.map((s, i) => (
               <li key={s.title}><span className="small gray">0{i + 1}</span><b>{s.title}</b><span className="gray">{s.proof}</span></li>
