@@ -47,16 +47,10 @@ export default function Home() {
               <div className="cap"><b>{c.title}</b><span className="gray">{c.sub}</span></div>
             </Link>
           ))}
-          <div className="card c3 soon">
-            <Frame label="COMING SOON" />
-            <span className="small no">03</span>
-            <div className="cap"><b>Final Project</b><span>최종 프로젝트는 4차에 채웁니다</span></div>
-          </div>
           <ol className="list">
             {cases.map((c) => (
               <li key={c.slug}><sup>{c.no}</sup><Link href={`/cases/${c.slug}`}>{c.title}</Link></li>
             ))}
-            <li className="soon"><sup>03</sup>Final Project</li>
           </ol>
         </div>
       </section>
