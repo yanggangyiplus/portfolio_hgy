@@ -9,3 +9,6 @@ presentation/*.mov
 __pycache__/
 .claude/settings.local.json
 한가영-자료/
+
+# 훅이 남기는 원본 기록. 제출용 정리는 prompts/ 에 옮긴다
+logs/
