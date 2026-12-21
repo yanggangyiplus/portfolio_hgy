@@ -40,7 +40,7 @@ export default function Home() {
       <section id="work" className="wrap section">
         <h2 className="display h2">Work</h2>
         <div className="work">
-          {cases.map((c, i) => (
+          {cases.filter((c) => !c.extra).map((c, i) => (
             <Link key={c.slug} href={`/cases/${c.slug}`} className={`card c${i + 1}`}>
               <Frame />
               <span className="small no">{c.no}</span>
@@ -48,7 +48,7 @@ export default function Home() {
             </Link>
           ))}
           <ol className="list">
-            {cases.map((c) => (
+            {cases.filter((c) => !c.extra).map((c) => (
               <li key={c.slug}><sup>{c.no}</sup><Link href={`/cases/${c.slug}`}>{c.title}</Link></li>
             ))}
           </ol>

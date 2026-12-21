@@ -4,7 +4,7 @@ import { cpSync, existsSync } from "node:fs";
 const src = new URL("../../cases/", import.meta.url);
 const dst = new URL("../content/cases/", import.meta.url);
 if (existsSync(src)) {
-  for (const f of ["case-1.md", "case-2.md"]) cpSync(new URL(f, src), new URL(f, dst));
+  for (const f of ["case-1.md", "case-2.md", "robot.md", "always-plan.md", "lih.md"]) cpSync(new URL(f, src), new URL(f, dst));
   // 4차 소개는 plan/ 모듈의 원고를 쓴다
   const plan = new URL("../../plan/final.md", import.meta.url);
   if (existsSync(plan)) cpSync(plan, new URL("final.md", dst));

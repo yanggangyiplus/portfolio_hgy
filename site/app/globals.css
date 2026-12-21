@@ -173,3 +173,6 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
 .theme-always .feature img { aspect-ratio: 1 / 1; }
 .theme-always .stat b { font-family: var(--font-gabarito), sans-serif; font-weight: 800; }
 @media (max-width: 760px) { .aw-hero { padding: 56px var(--side) 48px; } .aw-title { margin-top: 96px; } }
+
+/* Archive 프로젝트 페이지: 사이트 기본 색 그대로, 카드와 숫자 모양만 케이스 테마와 같게 */
+.theme-plain { --accent: #ffffff; --card: #0e0e0e; --line: #ffffff1f; }
