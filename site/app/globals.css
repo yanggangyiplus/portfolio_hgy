@@ -176,6 +176,6 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
 
 /* Archive 프로젝트 페이지: 사이트 기본 색 그대로, 카드와 숫자 모양만 케이스 테마와 같게 */
 .theme-plain { --accent: #ffffff; --card: #0e0e0e; --line: #ffffff1f; }
-.frame.thumb { border: 0; overflow: hidden; }
+.frame.thumb { border: 1px solid #ffffff1f; overflow: hidden; }
 .frame.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s; }
 .card:hover .frame.thumb img { transform: scale(1.03); }
