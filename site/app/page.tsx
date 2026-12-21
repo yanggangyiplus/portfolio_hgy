@@ -97,7 +97,7 @@ export default function Home() {
           <p>Python, PyTorch, OpenCV, YOLO, SAM 3, ROS 2, FastAPI, PostgreSQL, Docker, Next.js<br />
             <span className="gray">Claude Code로 개발하고, AI에게 맡긴 일과 직접 고친 점을 위임 로그로 남깁니다.</span></p>
         </div>
-        <div className="more-row"><Link href="/about" className="more">이력서 더보기</Link><a href="/hangayeong-resume.pdf" download className="more dl">이력서 PDF</a><a href="/hangayeong-portfolio.pdf" download className="more dl">포트폴리오 PDF</a></div>
+        <div className="more-row"><Link href="/about" className="more">이력서 더보기</Link><a href="/hangayeong-resume.pdf" download className="more dl">이력서 PDF 다운로드</a><a href="/hangayeong-portfolio.pdf" download className="more dl">포트폴리오 PDF 다운로드</a></div>
       </section>
 
       <footer id="contact" className="foot">

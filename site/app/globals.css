@@ -116,10 +116,10 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
 .timeline li:first-child { padding-top: 0; }
 .timeline b { font-weight: 600; }
 .more { display: inline-block; margin-top: 32px; font-size: 22px; font-weight: 600; }
-.more-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px; margin-top: 32px; }
+.more-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 24px; margin-top: 32px; }
 .more-row .more { margin-top: 0; }
-/* 이력서 더보기는 한 줄, PDF 두 개는 그 아래 줄 */
-.more-row > .more:not(.dl) { flex-basis: 100%; }
+/* 이력서 더보기 뒤는 두 칸, PDF 링크 사이는 한 칸 */
+.more-row > .more:not(.dl) { margin-right: 24px; }
 .more.dl { color: var(--gray); }
 @media (max-width: 760px) {
   .timeline li { grid-template-columns: 1fr; gap: 4px; }
