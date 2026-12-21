@@ -3,7 +3,7 @@
 export const me = {
   name: "HAN GA YEONG",
   role: "AI / ML ENGINEER",
-  oneLiner: "데이터를 직접 만들고, 모델을 학습시키고,\n배포까지 끝내는 AI 엔지니어",
+  oneLiner: "데이터를 직접 만들고, \n모델을 학습시키고,\n배포까지 끝내는 AI 엔지니어",
   strengths: [
     { title: "비전 모델 학습과 파인튜닝", proof: "딸기 수확 로봇에서 Box mAP@0.5 93.1%" },
     { title: "데이터 자동화", proof: "자동 라벨링으로 20,000장 중 87.62% 자동 승인" },
