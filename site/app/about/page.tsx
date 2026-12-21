@@ -26,7 +26,7 @@ export default function About() {
   return (
     <>
       <header className="top small">
-        <nav><Link href="/#work">Work</Link><Link href="/#archive">Archive</Link><Link href="/about">About</Link><a href="#contact">Contact</a></nav>
+        <nav><Link href="/#work">Work</Link><Link href="/#archive">Archive</Link><Link href="/#about">About</Link><a href="#contact">Contact</a></nav>
         <Link href="/" className="display logo" style={{ textDecoration: "none" }}>HGY</Link>
         <div className="right"><a href={me.github}>GitHub</a><a href={`mailto:${me.email}`}>Mail</a></div>
       </header>

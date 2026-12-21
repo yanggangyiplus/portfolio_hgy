@@ -12,7 +12,7 @@ export default function Home() {
   return (
     <>
       <header className="top small">
-        <nav><a href="#work">Work</a><a href="#archive">Archive</a><Link href="/about">About</Link><a href="#contact">Contact</a></nav>
+        <nav><a href="#work">Work</a><a href="#archive">Archive</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
         <span className="display logo">HGY</span>
         <div className="right"><a href={me.github}>GitHub</a><a href={`mailto:${me.email}`}>Mail</a></div>
       </header>
@@ -92,7 +92,7 @@ export default function Home() {
           <p>Python, PyTorch, OpenCV, YOLO, SAM 3, ROS 2, FastAPI, PostgreSQL, Docker, Next.js<br />
             <span className="gray">Claude Code로 개발하고, AI에게 맡긴 일과 직접 고친 점을 위임 로그로 남깁니다.</span></p>
         </div>
-        <Link href="/about" className="small more">경력과 학력 더 보기</Link>
+        <Link href="/about" className="more">더보기</Link>
       </section>
 
       <footer id="contact" className="foot">

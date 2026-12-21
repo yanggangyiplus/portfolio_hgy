@@ -112,7 +112,7 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
 .timeline li { display: grid; grid-template-columns: 1fr 3fr; gap: 24px; padding: 16px 0; border-bottom: 1px solid #8a8a8a55; }
 .timeline li:first-child { padding-top: 0; }
 .timeline b { font-weight: 600; }
-.more { display: inline-block; margin-top: 24px; }
+.more { display: inline-block; margin-top: 32px; font-size: 22px; font-weight: 600; }
 @media (max-width: 760px) {
   .timeline li { grid-template-columns: 1fr; gap: 4px; }
 }
