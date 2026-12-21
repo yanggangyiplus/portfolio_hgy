@@ -179,6 +179,5 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
 .frame.thumb { border: 1px solid #ffffff1f; overflow: hidden; }
 .frame.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s; }
 .card:hover .frame.thumb img { transform: scale(1.03); }
-/* 꼼지락 페이지: 로고 점 색 #2ec27e, 로고에 끝 점이 없으므로 제목 끝 점도 뺀다 */
+/* 꼼지락 페이지: 제목과 섹션 끝 점은 로고 o 와 같은 초록 #2ec27e */
 .theme-ggom { --accent: #2ec27e; --card: #0e0e0e; --line: #ffffff1f; }
-.theme-ggom .case h1::after { display: none; }

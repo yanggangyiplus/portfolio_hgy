@@ -31,7 +31,7 @@ export const archive: { group: string; period: string; items: Item[] }[] = [
   {
     group: "AI NATIVE CAREER CAMP", period: "2026.10 ~",
     items: [
-      { name: "꼼지락 GGomjirak", period: "2026.12 ~ 기획", team: "개인", desc: "실제 교구 없이 머리를 쓰고, 막히면 AI 선생님이 질문으로 이끄는 아이 교구 앱", caseSlug: "final" },
+      { name: "GGomjirak", period: "2026.12 ~ 기획", team: "개인", desc: "실제 교구 없이 머리를 쓰고, 막히면 AI 선생님이 질문으로 이끄는 아이 교구 앱", caseSlug: "final" },
       { name: "SpaceLog", period: "2026.11 ~ 12", team: "팀 4인", desc: "흩어진 기록을 한곳에 저장하고 내용으로 다시 찾는 개인 기록 서비스", caseSlug: "spacelog" },
       { name: "Always with", period: "2026.10 ~ 11", team: "개인", desc: "가족 소통과 포즈 추정 기반 낙상 알림을 묶은 가족 돌봄 웹앱", caseSlug: "always-with" },
     ],
