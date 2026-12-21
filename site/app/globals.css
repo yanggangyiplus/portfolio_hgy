@@ -9,6 +9,8 @@
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { background: var(--bg); color: var(--fg); }
+/* 넓은 화면에서는 전체를 67% 크기로 보여 준다 (크롬 67% 확대와 같은 크기). 휴대폰은 그대로 */
+@media (min-width: 1024px) { html { zoom: 0.67; } }
 body { font-family: "Pretendard", system-ui, sans-serif; font-size: var(--body); line-height: 1.7; word-break: keep-all; }
 a { color: inherit; }
 .display { font-family: var(--font-display), sans-serif; font-weight: 700; text-transform: uppercase; line-height: 1; letter-spacing: -0.01em; }
@@ -49,7 +51,8 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
 .card .no { position: absolute; top: 0; right: -28px; }
 .card .cap { margin-top: 12px; }
 .card .cap b { font-family: var(--font-display), sans-serif; text-transform: uppercase; font-size: 20px; display: block; }
-.work { column-gap: 32px; --col: calc((100vw - 2 * var(--side) - 11 * 32px) / 12); }
+/* 칸 폭은 Work 영역 폭(cqw) 기준이라 확대 비율과 상관없이 맞는다 */
+.work { column-gap: 32px; container-type: inline-size; --col: calc((100cqw - 11 * 32px) / 12); }
 .c1 { grid-column: 1 / 6; grid-row: 1; }
 /* 2번 이미지의 세로 중심을 1번 제목 글의 중심에 맞춤: 1번 이미지 높이(3:4) + 제목 중심 40px - 2번 이미지 높이(4:3)의 절반 */
 .c2 { grid-column: 7 / 13; grid-row: 1; margin-top: calc((5 * var(--col) + 128px) * 4 / 3 + 40px - (6 * var(--col) + 160px) * 3 / 8); }
