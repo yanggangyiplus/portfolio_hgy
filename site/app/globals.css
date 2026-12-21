@@ -120,6 +120,7 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
 .more { display: inline-block; margin-top: 32px; font-size: 22px; font-weight: 600; }
 .more-row { display: flex; flex-direction: column; align-items: flex-start; gap: 0.3em; margin-top: 32px; font-size: 22px; }
 .more-row .more { margin-top: 0; }
+.more-row.side { flex-direction: row; flex-wrap: wrap; gap: 0.3em 1.2em; }  /* About 페이지: 다운로드 두 개를 옆으로 */
 /* 한 줄에 하나씩. 이력서 더보기 뒤는 두 줄을 띄우고, PDF 링크 두 개는 바로 붙인다 */
 .more-row > .more:not(.dl) { margin-bottom: 2.7em; }
 .more.dl { color: var(--gray); }

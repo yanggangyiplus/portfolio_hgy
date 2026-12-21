@@ -33,7 +33,7 @@ export default function About() {
 
       <section className="wrap">
         <h1 className="display h2" style={{ marginTop: 64 }}>About</h1>
-        <div className="more-row dl"><a href="/hangayeong-resume.pdf" download className="more dl">이력서 PDF 다운로드</a><a href="/hangayeong-portfolio.pdf" download className="more dl">포트폴리오 PDF 다운로드</a></div>
+        <div className="more-row side dl"><a href="/hangayeong-resume.pdf" download className="more dl">이력서 PDF 다운로드</a><a href="/hangayeong-portfolio.pdf" download className="more dl">포트폴리오 PDF 다운로드</a></div>
         <div className="cols about-block">
           <p className="small gray">Profile</p>
           <div className="profile">
