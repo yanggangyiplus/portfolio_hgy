@@ -116,6 +116,8 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
 .timeline li:first-child { padding-top: 0; }
 .timeline b { font-weight: 600; }
 .more { display: inline-block; margin-top: 32px; font-size: 22px; font-weight: 600; }
+.more-row { display: flex; flex-wrap: wrap; gap: 0 32px; }
+.more.dl { color: var(--gray); }
 @media (max-width: 760px) {
   .timeline li { grid-template-columns: 1fr; gap: 4px; }
 }
@@ -216,3 +218,21 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
 }
 @keyframes slide { 0%, 33% { opacity: 1; } 39%, 94% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes dot { 0%, 33% { background: var(--fg); } 39%, 94% { background: var(--gray); } 100% { background: var(--fg); } }
+
+/* 이력서 PDF 와 인쇄용: 흰 종이에 검은 글씨, 메뉴와 버튼과 움직임은 뺀다 */
+@media print {
+  :root { --bg: #fff; --fg: #000; --gray: #555; }
+  html { zoom: 1; }
+  * { animation: none !important; }
+  .top, .foot, .dl, .progress { display: none !important; }
+  .about-block, .timeline li { break-inside: avoid; }
+  body { font-size: 12px; }
+  .wrap > h1 { display: none; }
+  .print-only { display: block !important; }
+  .cols { grid-template-columns: 90px 1fr; gap: 16px; padding-top: 14px; }
+  .about-block { margin-top: 18px; }
+  .about-block:first-of-type { margin-top: 0; border-top: 0; }
+  .profile { grid-template-columns: 110px 1fr; gap: 24px; }
+  .timeline li { grid-template-columns: 110px 1fr; gap: 16px; padding: 8px 0; }
+}
+.print-only { display: none; }

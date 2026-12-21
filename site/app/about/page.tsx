@@ -33,6 +33,7 @@ export default function About() {
 
       <section className="wrap">
         <h1 className="display h2" style={{ marginTop: 64 }}>About</h1>
+        <div className="more-row dl"><a href="/hangayeong-resume.pdf" download className="more dl">이력서 PDF 다운로드</a><a href="/hangayeong-portfolio.pdf" download className="more dl">포트폴리오 PDF 다운로드</a></div>
         <div className="cols about-block">
           <p className="small gray">Profile</p>
           <div className="profile">
@@ -40,6 +41,7 @@ export default function About() {
             <div>
             <p className="about-name">{profile.nameKo} <span className="display">{me.name}</span></p>
             <p className="gray">{me.role}, 신입</p>
+            <p className="print-only gray">{me.email}, {me.github.replace("https://", "")}</p>
             {profile.intro.map((t) => <p key={t} style={{ marginTop: 16 }}>{t}</p>)}
           </div>
           </div>
