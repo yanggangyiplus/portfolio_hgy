@@ -43,10 +43,12 @@ def main():
     out = ROOT / "submission" / f"개인_{name}"
     out.mkdir(parents=True, exist_ok=True)
     copied = []
-    for rel in COPY + [f"docs/위임로그/{name}.md"]:
+    # 드라이브 자동 확인은 파일 이름의 「위임」 을 찾으므로 위임 로그 사본은 이름을 바꿔 넣는다
+    targets = [(rel, Path(rel).name) for rel in COPY] + [(f"docs/위임로그/{name}.md", f"위임로그_{name}.md")]
+    for rel, dst in targets:
         if (ROOT / rel).exists():
-            shutil.copy2(ROOT / rel, out / Path(rel).name)
-            copied.append(Path(rel).name)
+            shutil.copy2(ROOT / rel, out / dst)
+            copied.append(dst)
     slides, videos = files_in("presentation", SLIDE_EXT), files_in("presentation", VIDEO_EXT)
     for p in slides + videos:
         shutil.copy2(p, out / p.name)
