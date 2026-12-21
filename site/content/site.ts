@@ -17,7 +17,7 @@ export const me = {
 export const cases: { slug: string; file: string; no: string; title: string; sub: string; tag: string; theme?: string; tagline?: string; extra?: boolean; thumb?: string }[] = [
   { slug: "always-with", file: "case-1.md", no: "01", title: "Always with", sub: "낙상을 알리고 안부를 나누는 가족 돌봄 웹앱", tag: "AI NATIVE CAREER CAMP 1차", theme: "always", tagline: "언제 어디서나 서로 돌보는 가족", thumb: "/thumbs/always-with.jpg" },
   { slug: "spacelog", file: "case-2.md", no: "02", title: "SpaceLog", sub: "흩어진 기록을 내용으로 다시 찾는 서비스", tag: "AI NATIVE CAREER CAMP 2차", theme: "spacelog", tagline: "기억나는 대로 꺼내 쓰는, 나만의 기록 우주", thumb: "/thumbs/spacelog.jpg" },
-  { slug: "final", file: "final.md", no: "03", title: "GGomjirak", sub: "꼼지락, 실제 교구 없이 머리를 쓰는 아이 교구 앱, 4차에 만듭니다", tag: "AI NATIVE CAREER CAMP 4차 기획", theme: "ggom", thumb: "/thumbs/final.jpg" },
+  { slug: "final", file: "final.md", no: "03", title: "GGomjirak", sub: "실제 교구 없이 머리를 쓰고, 막히면 AI 선생님이 질문으로 이끄는 아이 교구 앱(진행중)", tag: "AI NATIVE CAREER CAMP 4차 기획", theme: "ggom", thumb: "/thumbs/final.jpg" },
   // extra: Work 카드에는 안 나오고 Archive 에서만 들어가는 프로젝트 페이지
   { slug: "robot", file: "robot.md", no: "", title: "딸기 수확 로봇 시스템", sub: "", tag: "ROBOTICS", theme: "plain", extra: true },
   { slug: "always-plan", file: "always-plan.md", no: "", title: "Always_plan", sub: "", tag: "AI PRODUCT PLANNING & DEVELOPMENT", theme: "plain", extra: true },
