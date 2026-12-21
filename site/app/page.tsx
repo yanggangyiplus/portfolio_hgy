@@ -82,7 +82,10 @@ export default function Home() {
         <h2 className="display h2">About</h2>
         <div className="cols">
           <p className="small gray">Who</p>
-          <p>패션디자인을 전공하고 카페 두 곳을 직접 운영했습니다. 2025년부터 AI 부트캠프와 로보틱스 과정, AI 네이티브 커리어 캠프에서 비전 모델과 AI 서비스를 만들고 있습니다.</p>
+          <div>
+            <p>패션디자인을 전공하고 카페 두 곳을 직접 운영했습니다.</p>
+            <p style={{ marginTop: 16 }}>2025년부터 AI 부트캠프와 로보틱스 과정, AI 네이티브 커리어 캠프에서 비전 모델과 AI 서비스를 만들고 있습니다.</p>
+          </div>
         </div>
         <div className="cols" style={{ marginTop: 48 }}>
           <p className="small gray">Tools</p>
