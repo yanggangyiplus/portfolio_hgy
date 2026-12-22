@@ -31,6 +31,7 @@ Next.js 로 만들고 Vercel 에 배포했습니다. 배포는 사이트를 인�
 | 케이스 글 | Claude Code | `prompts/케이스.md` | 케이스 2개 선택, 글 순서, 넣을 숫자와 뺄 내용 |
 | 최종 프로젝트 기획 | Claude Code | `prompts/최종기획.md` | 만들 앱, 방향, 이름, 혼자 진행, 사용 제한 방식 |
 | 개인정보와 배포 | Claude Code, Vercel | `prompts/개인정보와배포.md`, `/delegation-log` | 가릴 정보, 제출용 레포 분리, 얼굴 흐림 |
+| 시연 영상 | Claude Code | `prompts/시연영상.md` | 설명 대본, 영상 길이, 안내 문구 위치, 장면 순서, 마지막 화면 |
 
 - 프롬프트 정리는 `prompts/` 에 있습니다. 원본 기록은 공개하지 않습니다.
 - AI 실수를 잡아 고친 사례는 `docs/위임로그/한가영.md` 의 ⑤ 칸에 있습니다.
