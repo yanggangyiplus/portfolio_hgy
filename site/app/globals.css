@@ -187,6 +187,22 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
 
 /* Archive 프로젝트 페이지: 사이트 기본 색 그대로, 카드와 숫자 모양만 케이스 테마와 같게 */
 .theme-plain { --accent: #ffffff; --card: #0e0e0e; --line: #ffffff1f; }
+/* 딸기 수확 로봇: plain 과 같고 제목 끝 점만 딸기 빨강 */
+.theme-robot { --accent: #ffffff; --card: #0e0e0e; --line: #ffffff1f; }
+.theme-robot .case h1::after, .theme-robot .case h2::after { background: #e5202b; }
+/* 포트폴리오 PDF 구성을 따르는 프로젝트 페이지: 요약 줄과 담당 상자 */
+.case .sum > div { display: grid; grid-template-columns: 110px 1fr 2fr; gap: 24px; align-items: center; padding: 28px 0; border-top: 1px solid var(--fg); }
+.case .sum span { justify-self: start; border: 1px solid var(--fg); border-radius: 999px; padding: 6px 16px; font-size: 13px; font-weight: 600; }
+.case .sum b { font-family: var(--font-display), sans-serif; font-size: clamp(20px, 2.4vw, 28px); }
+.case .sum p { margin: 0; }
+.case .roles { list-style: none; padding: 0; margin: 24px 0; border: 1px solid var(--fg); }
+.case .roles li { margin: 0; padding: 14px 16px; text-align: center; font-weight: 600; border-top: 1px solid var(--fg); }
+.case .roles li:first-child { border-top: 0; }
+.themed .pair p { margin: 0; }
+@media (max-width: 760px) {
+  .case .sum > div { grid-template-columns: 1fr; gap: 8px; }
+  .themed .pair { grid-template-columns: 1fr; }
+}
 .frame.thumb { border: 1px solid #ffffff1f; overflow: hidden; }
 .frame.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s; }
 .card:hover .frame.thumb img { transform: scale(1.03); }
