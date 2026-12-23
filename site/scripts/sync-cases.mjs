@@ -8,6 +8,9 @@ if (existsSync(src)) {
   // 4차 소개는 plan/ 모듈의 원고를 쓴다
   const plan = new URL("../../plan/final.md", import.meta.url);
   if (existsSync(plan)) cpSync(plan, new URL("final.md", dst));
+  // 관리자 화면의 공고와 역량 데이터는 jd/ 모듈의 것을 쓴다
+  const jd = new URL("../../jd/postings.json", import.meta.url);
+  if (existsSync(jd)) cpSync(jd, new URL("../content/jd.json", import.meta.url));
   console.log("cases 복사 완료");
 } else {
   console.log("cases/ 없음 — content/cases 의 사본 사용");

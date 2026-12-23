@@ -260,3 +260,34 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
   .timeline li { grid-template-columns: 110px 1fr; gap: 16px; padding: 8px 0; }
 }
 .print-only { display: none; }
+
+/* 관리자 화면 /admin. 메뉴에 없고 비밀번호로만 들어간다 */
+.admin, .admin.case { max-width: 2000px; margin: 0 auto; padding: 48px var(--side) 96px; }  /* 넓은 화면을 채운다 */
+.admin h1 { font-size: var(--title); margin: 0 0 24px; }
+.admin-login { display: grid; gap: 12px; max-width: 320px; }
+.admin-login input, .admin button { font: inherit; color: var(--fg); background: transparent; border: 1px solid var(--fg); padding: 10px 12px; }
+.admin button { cursor: pointer; }
+.admin-top, .admin-top div { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.admin-tabs { display: flex; gap: 8px; margin: 8px 0 32px; border-bottom: 1px solid var(--fg); }
+.admin-tabs a { padding: 10px 20px; text-decoration: none; color: var(--gray); }
+.admin-tabs a[aria-current] { color: var(--bg); background: var(--fg); font-weight: 600; }
+.admin-post { border-top: 1px solid #8a8a8a55; padding: 16px 0; display: grid; grid-template-columns: 24px 1fr; gap: 12px; align-items: start; }
+.admin-post input { width: 18px; height: 18px; margin-top: 4px; accent-color: #e5202b; }
+.admin-need { list-style: none; padding: 0 !important; }
+.admin-go { margin-top: 24px; }
+.admin-matrix th { text-align: center; color: var(--fg); }
+.admin-matrix th:first-child, .admin-matrix th:last-child { text-align: left; }
+.admin-cell { text-align: center !important; font-size: 20px; }
+.admin-post summary { cursor: pointer; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; }
+.admin-post h3 { font-size: 16px; margin: 24px 0 8px; }
+.admin-fit { margin-left: auto; white-space: nowrap; }
+.admin td ul { padding-left: 16px; margin: 0; }
+.admin i { font-style: normal; }
+.admin .tri { color: #e5202b; font-weight: 700; }  /* ⭕ ❌ 이모지와 같은 빨강 */
+.admin p.small, .admin th .small { text-transform: none; letter-spacing: 0; }  /* LoRA 같은 표기가 대문자로 바뀌지 않게 */
+@media (max-width: 760px) {
+  .admin, .admin.case { padding-top: 24px; }
+  .admin-tabs a { flex: 1; text-align: center; padding: 10px 0; }
+  .admin-fit { margin-left: 0; flex-basis: 100%; }
+  .admin-matrix th, .admin-matrix td { min-width: 140px; }
+}
