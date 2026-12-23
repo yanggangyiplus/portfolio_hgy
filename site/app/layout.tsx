@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Unbounded, DM_Serif_Display, Gabarito } from "next/font/google";
 import "./globals.css";
+import LogoSecret from "./logo-secret";
 
 const display = Unbounded({ subsets: ["latin"], weight: ["700"], variable: "--font-display" });
 // SpaceLog 케이스의 큰 숫자용 (발표 자료의 세리프 숫자)
@@ -20,7 +21,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
       </head>
-      <body>{children}</body>
+      <body>{children}<LogoSecret /></body>
     </html>
   );
 }
