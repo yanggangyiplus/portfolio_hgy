@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Unbounded, DM_Serif_Display, Gabarito } from "next/font/google";
 import "./globals.css";
 import LogoSecret from "./logo-secret";
+import ThemeToggle from "./theme-toggle";
 
 const display = Unbounded({ subsets: ["latin"], weight: ["700"], variable: "--font-display" });
 // SpaceLog 케이스의 큰 숫자용 (발표 자료의 세리프 숫자)
@@ -17,11 +18,13 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="ko" className={`${display.variable} ${serif.variable} ${gabarito.variable}`}>
+    <html lang="ko" suppressHydrationWarning className={`${display.variable} ${serif.variable} ${gabarito.variable}`}>
       <head>
+        {/* 화면이 그려지기 전에 저장해 둔 모드를 먼저 적용해 깜빡임을 막는다 */}
+        <script dangerouslySetInnerHTML={{ __html: `try{if(localStorage.getItem("theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}` }} />
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
       </head>
-      <body>{children}<LogoSecret /></body>
+      <body>{children}<LogoSecret /><ThemeToggle /></body>
     </html>
   );
 }

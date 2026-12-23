@@ -1,12 +1,15 @@
 /* 값은 brand/DESIGN.md 에서만 가져온다 */
 :root {
   --bg: #000000; --fg: #ffffff; --gray: #8a8a8a;
+  --soft: #cfcfcf; --dim: #3a3a3a; --line: #ffffff1f; --card: #0e0e0e;  /* 덜 밝은 글, 아직 안 밝아진 글, 옅은 선, 카드 바탕 */
   --side: 40px; --section: 160px;
   --title: 40px; --body: 18px; --small: 12px;
 }
 @media (max-width: 760px) {
   :root { --side: 20px; --section: 96px; --title: 26px; --body: 16px; }
 }
+/* 라이트 모드: 오른쪽 아래 버튼으로 바꾼다. 기본은 브랜드 색인 다크 */
+html[data-theme="light"] { --bg: #ecebe6; --fg: #151515; --gray: #6e6d68; --soft: #33322f; --dim: #c2c1ba; --line: #0000001f; --card: #e2e1db; }  /* 포트폴리오 PDF 의 차분한 회색 바탕 */
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { background: var(--bg); color: var(--fg); }
 /* 화면 전체 크기: 데스크톱 67% (크롬 67% 확대와 같은 크기), 태블릿 75%, 휴대폰 85% */
@@ -135,10 +138,10 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
 }
 
 /* 케이스 테마. .themed 는 공통 모양, --accent · --card · --line 은 테마마다 정한다. SpaceLog 는 팀 발표 자료의 우주 테마 */
-.theme-spacelog { --accent: #0066cc; --card: #0e0e0e; --line: #ffffff1f; background: #000 url(/cases/spacelog/stars.svg) center top / 1400px auto repeat; min-height: 100vh; }
+.theme-spacelog { --accent: #0066cc; --card: #0e0e0e; --line: #ffffff1f; --bg: #000000; --fg: #ffffff; --gray: #8a8a8a; --soft: #cfcfcf; color: var(--fg); background: #000 url(/cases/spacelog/stars.svg) center top / 1400px auto repeat; min-height: 100vh; }
 .sl-hero { position: relative; text-align: center; padding: 120px var(--side) 80px; overflow: hidden; }
 .sl-logo { width: min(460px, 70vw); height: auto; }
-.sl-hero p { margin-top: 20px; color: #cfcfcf; }
+.sl-hero p { margin-top: 20px; color: var(--soft); }
 .sl-planet { position: absolute; right: -60px; top: -40px; width: min(420px, 45vw); opacity: 0.95; }
 .sl-astro { position: absolute; left: 6%; bottom: 10px; width: min(150px, 22vw); }
 .themed .case { max-width: 960px; }
@@ -156,7 +159,7 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
 .themed .stat b { font-family: var(--font-serif), serif; font-weight: 400; font-size: clamp(64px, 10vw, 120px); line-height: 1; }
 .themed .stat b.blue { color: var(--accent); }
 .themed .stat span { font-size: 28px; color: var(--gray); }
-.themed .stat p { flex-basis: 100%; margin: 8px 0 0; color: #cfcfcf; }
+.themed .stat p { flex-basis: 100%; margin: 8px 0 0; color: var(--soft); }
 .themed .foot { border-top-color: var(--line); }
 @media (max-width: 760px) {
   .sl-hero { padding: 72px var(--side) 96px; }
@@ -170,25 +173,25 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
 .themed .feature { background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
 .themed .feature img { margin: 0; border: 0; border-radius: 0; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-bottom: 1px solid var(--line); }
 .themed .feature h3 { font-size: 20px; font-weight: 700; margin: 20px 24px 8px; }
-.themed .feature p { margin: 0 24px 24px; color: #cfcfcf; font-size: 16px; }
+.themed .feature p { margin: 0 24px 24px; color: var(--soft); font-size: 16px; }
 @media (max-width: 760px) { .themed .features { grid-template-columns: 1fr; } }
 
 /* Always with 케이스 테마: 앱 화면을 따른다 (잉크 #0d0c11 + 보라 #6c3cff + 큰 원 + 제목 끝 보라 점 + Gabarito) */
-.theme-always { --accent: #6c3cff; --card: #17161d; --line: #ffffff1f; background: #0d0c11; min-height: 100vh; }
+.theme-always { --accent: #6c3cff; --card: #17161d; --line: #ffffff1f; --bg: #0d0c11; --fg: #ffffff; --gray: #8a8a8a; --soft: #cfcfcf; color: var(--fg); background: #0d0c11; min-height: 100vh; }
 .aw-hero { position: relative; overflow: hidden; padding: 96px var(--side) 72px; }
 .aw-disc { position: absolute; right: 8%; top: 32px; width: min(360px, 42vw); aspect-ratio: 1; border-radius: 50%; background: var(--accent); }
 .aw-title { position: relative; color: var(--fg); font-family: var(--font-gabarito), sans-serif; font-weight: 800; font-size: clamp(56px, 13vw, 200px); letter-spacing: -0.03em; line-height: 0.9; margin: 140px 0 0; }
 .aw-title span { display: inline-block; width: 0.19em; height: 0.19em; border-radius: 50%; background: var(--accent); margin-left: 0.05em; }
-.aw-hero p { position: relative; margin-top: 24px; color: #cfcfcf; }
+.aw-hero p { position: relative; margin-top: 24px; color: var(--soft); }
 .theme-always .case h1, .theme-always .case h2 { font-family: var(--font-gabarito), Pretendard, sans-serif; }
 .theme-always .feature img { aspect-ratio: 1 / 1; }
 .theme-always .stat b { font-family: var(--font-gabarito), sans-serif; font-weight: 800; }
 @media (max-width: 760px) { .aw-hero { padding: 56px var(--side) 48px; } .aw-title { margin-top: 96px; } }
 
 /* Archive 프로젝트 페이지: 사이트 기본 색 그대로, 카드와 숫자 모양만 케이스 테마와 같게 */
-.theme-plain { --accent: #ffffff; --card: #0e0e0e; --line: #ffffff1f; }
+.theme-plain { --accent: var(--fg); }
 /* 딸기 수확 로봇: plain 과 같고 제목 끝 점만 프로젝트 색 */
-.theme-robot, .theme-aplan, .theme-lih { --accent: #ffffff; --card: #0e0e0e; --line: #ffffff1f; --dot: #e5202b; }
+.theme-robot, .theme-aplan, .theme-lih { --accent: var(--fg); --dot: #e5202b; }
 .theme-aplan { --dot: #ff7a1a; }  /* Always_plan 주황 */
 .theme-lih { --dot: #ffd400; }  /* LIH 노랑 */
 :is(.theme-robot, .theme-aplan, .theme-lih) .case :is(h1, h2)::after { background: var(--dot); }
@@ -205,11 +208,11 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
   .case .sum > div { grid-template-columns: 1fr; gap: 8px; }
   .themed .pair { grid-template-columns: 1fr; }
 }
-.frame.thumb { border: 1px solid #ffffff1f; overflow: hidden; }
+.frame.thumb { border: 1px solid var(--line); overflow: hidden; }
 .frame.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s; }
 .card:hover .frame.thumb img { transform: scale(1.03); }
 /* 꼼지락 페이지: 제목과 섹션 끝 점은 로고 o 와 같은 초록 #2ec27e */
-.theme-ggom { --accent: #2ec27e; --card: #0e0e0e; --line: #ffffff1f; }
+.theme-ggom { --accent: #2ec27e; }
 
 /* 스크롤 인터랙션. 지원하는 브라우저에서, 움직임을 줄이지 않은 사용자에게만 켠다. 그 밖에는 글이 그대로 보인다 */
 .progress { display: none; }
@@ -218,7 +221,7 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
     /* 홈 한 줄 소개: 단어가 차례로 회색에서 흰색으로 */
     .about .one { view-timeline-name: --one; }
     .about .one span { animation: word-fill linear both; animation-timeline: --one; animation-range: cover calc(10% + var(--i) * 4%) cover calc(16% + var(--i) * 4%); }
-    @keyframes word-fill { from { color: #3a3a3a; } to { color: var(--fg); } }
+    @keyframes word-fill { from { color: var(--dim); } to { color: var(--fg); } }
 
     /* 섹션과 문단이 화면에 들어올 때 아래에서 살짝 떠오름 */
     .case > div > *, .section > h2, .card, .list, .rows li, .about .strengths > li { animation: rise linear both; animation-timeline: view(); animation-range: entry 0px entry 180px; }
@@ -291,3 +294,9 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
   .admin-fit { margin-left: 0; flex-basis: 100%; }
   .admin-matrix th, .admin-matrix td { min-width: 140px; }
 }
+
+/* 다크, 라이트 바꾸는 버튼. 지금 모드의 반대 이름을 보여 준다 */
+.mode { position: fixed; right: 24px; bottom: 24px; z-index: 50; font: inherit; font-size: 14px; letter-spacing: 0.08em; padding: 10px 16px; color: var(--fg); background: var(--bg); border: 1px solid var(--fg); cursor: pointer; }
+.mode .to-dark, html[data-theme="light"] .mode .to-light { display: none; }
+html[data-theme="light"] .mode .to-dark { display: inline; }
+@media print { .mode { display: none; } }
