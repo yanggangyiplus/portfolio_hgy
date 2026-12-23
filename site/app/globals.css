@@ -86,7 +86,7 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
 .case h2 { font-size: var(--small); text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray); margin: 64px 0 16px; border-top: 1px solid var(--fg); padding-top: 16px; }
 .case p, .case li { margin-bottom: 8px; }
 .case a, .rows a, .foot a { overflow-wrap: anywhere; }
-.case ul { padding-left: 20px; }
+.case ul, .case ol { padding-left: 20px; }
 .case table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 15px; }
 .case th, .case td { border-top: 1px solid #8a8a8a55; padding: 10px 8px; text-align: left; vertical-align: top; }
 .case th { color: var(--gray); font-weight: 400; }
@@ -187,9 +187,11 @@ svg.wordmark { display: block; width: 100%; height: auto; fill: var(--gray); opa
 
 /* Archive 프로젝트 페이지: 사이트 기본 색 그대로, 카드와 숫자 모양만 케이스 테마와 같게 */
 .theme-plain { --accent: #ffffff; --card: #0e0e0e; --line: #ffffff1f; }
-/* 딸기 수확 로봇: plain 과 같고 제목 끝 점만 딸기 빨강 */
-.theme-robot { --accent: #ffffff; --card: #0e0e0e; --line: #ffffff1f; }
-.theme-robot .case h1::after, .theme-robot .case h2::after { background: #e5202b; }
+/* 딸기 수확 로봇: plain 과 같고 제목 끝 점만 프로젝트 색 */
+.theme-robot, .theme-aplan, .theme-lih { --accent: #ffffff; --card: #0e0e0e; --line: #ffffff1f; --dot: #e5202b; }
+.theme-aplan { --dot: #ff7a1a; }  /* Always_plan 주황 */
+.theme-lih { --dot: #ffd400; }  /* LIH 노랑 */
+:is(.theme-robot, .theme-aplan, .theme-lih) .case :is(h1, h2)::after { background: var(--dot); }
 /* 포트폴리오 PDF 구성을 따르는 프로젝트 페이지: 요약 줄과 담당 상자 */
 .case .sum > div { display: grid; grid-template-columns: 110px 1fr 2fr; gap: 24px; align-items: center; padding: 28px 0; border-top: 1px solid var(--fg); }
 .case .sum span { justify-self: start; border: 1px solid var(--fg); border-radius: 999px; padding: 6px 16px; font-size: 13px; font-weight: 600; }

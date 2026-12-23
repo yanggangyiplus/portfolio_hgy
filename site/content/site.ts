@@ -20,8 +20,8 @@ export const cases: { slug: string; file: string; no: string; title: string; sub
   { slug: "final", file: "final.md", no: "03", title: "GGomjirak", sub: "실제 교구 없이 머리를 쓰고, 막히면 AI 선생님이 질문으로 이끄는 아이 교구 앱(진행중)", tag: "AI NATIVE CAREER CAMP 4차 기획", theme: "ggom", thumb: "/thumbs/final.jpg" },
   // extra: Work 카드에는 안 나오고 Archive 에서만 들어가는 프로젝트 페이지
   { slug: "robot", file: "robot.md", no: "", title: "딸기 수확 로봇 시스템", sub: "", tag: "ROBOTICS", theme: "robot", extra: true },
-  { slug: "always-plan", file: "always-plan.md", no: "", title: "Always_plan", sub: "", tag: "AI PRODUCT PLANNING & DEVELOPMENT", theme: "plain", extra: true },
-  { slug: "lih", file: "lih.md", no: "", title: "LIH Local Intelligence Hub", sub: "", tag: "PERSONAL PROJECT", theme: "plain", extra: true },
+  { slug: "always-plan", file: "always-plan.md", no: "", title: "Always_plan", sub: "", tag: "AI PRODUCT PLANNING & DEVELOPMENT", theme: "aplan", extra: true },
+  { slug: "lih", file: "lih.md", no: "", title: "LIH Local Intelligence Hub", sub: "", tag: "PERSONAL PROJECT", theme: "lih", extra: true },
 ];
 
 // 전체 프로젝트 아카이브. 근거: 한가영-자료 포트폴리오 프로젝트 리스트 · 이력서
